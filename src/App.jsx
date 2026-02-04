@@ -19,8 +19,12 @@ function App() {
       <h1>Vite + React</h1>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
+          Increment
         </button>
+        <button onClick={() => setCount((count) => count - 1)}>
+          Decreament
+        </button>
+        <p>Count is {count}</p>
         <p>
           Edit <code>src/App.jsx</code> and save to test HMR
         </p>
